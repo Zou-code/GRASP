@@ -1,0 +1,4 @@
+model_id: glm-4.7
+api_key_env: ZHIPU_API_KEY
+thinking: disabled
+base_url_env: ZHIPU_BASE_URL

@@ -1,0 +1,901 @@
+model,task_id,variant,dimension,score,rater_count,submission_count,method,dimension_label
+deepseek-v3.2,task_2,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_2,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_2,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_2,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_2,initial,correctness,3.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_2,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_2,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_2,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_2,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_3,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_3,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_3,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_3,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_3,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_3,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_3,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_3,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_3,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_5,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_5,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_5,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_5,initial,completeness,2.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_5,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_5,initial,granularity,2.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_5,refined,completeness,2.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_5,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_5,refined,granularity,2.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_6,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_6,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_6,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_6,initial,completeness,5.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_6,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_6,initial,granularity,5.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_6,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_6,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_6,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_8,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_8,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_8,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_8,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_8,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_8,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_8,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_8,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_8,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_13,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_13,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_13,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_13,initial,completeness,2.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_13,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_13,initial,granularity,2.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_13,refined,completeness,2.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_13,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_13,refined,granularity,2.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_43,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_43,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_43,few-shot,granularity,2.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_43,initial,completeness,2.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_43,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_43,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_43,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_43,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_43,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_44,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_44,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_44,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_44,initial,completeness,5.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_44,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_44,initial,granularity,5.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_44,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_44,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_44,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_51,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_51,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_51,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_51,initial,completeness,2.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_51,initial,correctness,3.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_51,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_51,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_51,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_51,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_53,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_53,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_53,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_53,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_53,initial,correctness,3.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_53,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_53,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_53,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_53,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_54,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_54,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_54,few-shot,granularity,2.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_54,initial,completeness,2.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_54,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_54,initial,granularity,2.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_54,refined,completeness,2.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_54,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_54,refined,granularity,2.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_55,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_55,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_55,few-shot,granularity,2.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_55,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_55,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_55,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_55,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_55,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_55,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_56,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_56,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_56,few-shot,granularity,2.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_56,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_56,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_56,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_56,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_56,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_56,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_57,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_57,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_57,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_57,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_57,initial,correctness,3.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_57,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_57,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_57,refined,correctness,3.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_57,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_60,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_60,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_60,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_60,initial,completeness,2.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_60,initial,correctness,3.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_60,initial,granularity,2.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_60,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_60,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_60,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_61,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_61,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_61,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_61,initial,completeness,2.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_61,initial,correctness,3.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_61,initial,granularity,2.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_61,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_61,refined,correctness,3.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_61,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_62,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_62,few-shot,correctness,2.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_62,few-shot,granularity,2.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_62,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_62,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_62,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_62,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_62,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_62,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_64,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_64,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_64,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_64,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_64,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_64,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_64,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_64,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_64,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_65,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_65,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_65,few-shot,granularity,2.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_65,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_65,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_65,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_65,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_65,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_65,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_66,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_66,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_66,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_66,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_66,initial,correctness,3.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_66,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_66,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_66,refined,correctness,3.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_66,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_67,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_67,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_67,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_67,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_67,initial,correctness,3.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_67,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_67,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_67,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_67,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_68,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_68,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_68,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_68,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_68,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_68,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_68,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_68,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_68,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_69,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_69,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_69,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_69,initial,completeness,5.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_69,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_69,initial,granularity,5.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_69,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_69,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_69,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_70,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_70,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_70,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_70,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_70,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_70,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_70,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_70,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_70,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_72,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_72,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_72,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_72,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_72,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_72,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_72,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_72,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_72,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_73,few-shot,completeness,1.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_73,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_73,few-shot,granularity,2.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_73,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_73,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_73,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_73,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_73,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_73,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_74,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_74,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_74,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_74,initial,completeness,5.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_74,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_74,initial,granularity,5.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_74,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_74,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_74,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_75,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_75,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_75,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_75,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_75,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_75,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_75,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_75,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_75,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_78,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_78,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_78,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_78,initial,completeness,2.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_78,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_78,initial,granularity,2.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_78,refined,completeness,2.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_78,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_78,refined,granularity,2.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_80,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_80,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_80,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_80,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_80,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_80,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_80,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_80,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_80,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_82,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_82,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_82,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_82,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_82,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_82,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_82,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_82,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_82,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_83,few-shot,completeness,1.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_83,few-shot,correctness,2.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_83,few-shot,granularity,1.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_83,initial,completeness,2.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_83,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_83,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_83,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_83,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_83,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_84,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_84,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_84,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_84,initial,completeness,2.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_84,initial,correctness,3.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_84,initial,granularity,2.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_84,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_84,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_84,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_85,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_85,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_85,few-shot,granularity,,0,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_85,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_85,initial,correctness,,0,1,GRASP-initial,Correctness
+deepseek-v3.2,task_85,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_85,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_85,refined,correctness,3.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_85,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_86,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_86,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_86,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_86,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_86,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_86,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_86,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_86,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_86,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_87,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_87,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_87,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_87,initial,completeness,5.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_87,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_87,initial,granularity,5.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_87,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_87,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_87,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_88,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_88,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_88,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_88,initial,completeness,2.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_88,initial,correctness,3.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_88,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_88,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_88,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_88,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_89,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_89,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_89,few-shot,granularity,2.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_89,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_89,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_89,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_89,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_89,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_89,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_90,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_90,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_90,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_90,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_90,initial,correctness,3.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_90,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_90,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_90,refined,correctness,3.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_90,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_93,few-shot,completeness,5.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_93,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_93,few-shot,granularity,5.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_93,initial,completeness,2.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_93,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_93,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_93,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_93,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_93,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_95,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_95,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_95,few-shot,granularity,2.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_95,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_95,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_95,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_95,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_95,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_95,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_99,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_99,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_99,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_99,initial,completeness,2.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_99,initial,correctness,3.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_99,initial,granularity,2.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_99,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_99,refined,correctness,3.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_99,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_103,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_103,few-shot,correctness,2.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_103,few-shot,granularity,2.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_103,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_103,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_103,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_103,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_103,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_103,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_104,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_104,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_104,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_104,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_104,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_104,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_104,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_104,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_104,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_105,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_105,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_105,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_105,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_105,initial,correctness,3.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_105,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_105,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_105,refined,correctness,3.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_105,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_106,few-shot,completeness,5.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_106,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_106,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_106,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_106,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_106,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_106,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_106,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_106,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_107,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_107,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_107,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_107,initial,completeness,5.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_107,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_107,initial,granularity,5.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_107,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_107,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_107,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_109,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_109,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_109,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_109,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_109,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_109,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_109,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_109,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_109,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_110,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_110,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_110,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_110,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_110,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_110,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_110,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_110,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_110,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_112,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_112,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_112,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_112,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_112,initial,correctness,3.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_112,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_112,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_112,refined,correctness,3.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_112,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_142,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_142,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_142,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_142,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_142,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_142,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_142,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_142,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_142,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_143,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_143,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_143,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_143,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_143,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_143,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_143,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_143,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_143,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_144,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_144,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_144,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_144,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_144,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_144,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_144,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_144,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_144,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_145,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_145,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_145,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_145,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_145,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_145,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_145,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_145,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_145,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_146,few-shot,completeness,5.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_146,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_146,few-shot,granularity,5.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_146,initial,completeness,5.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_146,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_146,initial,granularity,5.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_146,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_146,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_146,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_147,few-shot,completeness,5.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_147,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_147,few-shot,granularity,5.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_147,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_147,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_147,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_147,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_147,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_147,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_148,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_148,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_148,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_148,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_148,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_148,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_148,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_148,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_148,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_149,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_149,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_149,few-shot,granularity,2.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_149,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_149,initial,correctness,3.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_149,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_149,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_149,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_149,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_150,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_150,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_150,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_150,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_150,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_150,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_150,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_150,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_150,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_151,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_151,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_151,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_151,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_151,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_151,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_151,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_151,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_151,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_152,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_152,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_152,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_152,initial,completeness,5.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_152,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_152,initial,granularity,5.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_152,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_152,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_152,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_153,few-shot,completeness,5.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_153,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_153,few-shot,granularity,5.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_153,initial,completeness,5.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_153,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_153,initial,granularity,5.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_153,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_153,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_153,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_154,few-shot,completeness,5.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_154,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_154,few-shot,granularity,5.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_154,initial,completeness,5.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_154,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_154,initial,granularity,5.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_154,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_154,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_154,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_155,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_155,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_155,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_155,initial,completeness,5.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_155,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_155,initial,granularity,5.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_155,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_155,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_155,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_156,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_156,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_156,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_156,initial,completeness,5.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_156,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_156,initial,granularity,5.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_156,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_156,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_156,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_157,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_157,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_157,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_157,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_157,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_157,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_157,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_157,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_157,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_158,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_158,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_158,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_158,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_158,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_158,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_158,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_158,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_158,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_159,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_159,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_159,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_159,initial,completeness,2.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_159,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_159,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_159,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_159,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_159,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_160,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_160,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_160,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_160,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_160,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_160,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_160,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_160,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_160,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_161,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_161,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_161,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_161,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_161,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_161,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_161,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_161,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_161,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_162,few-shot,completeness,5.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_162,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_162,few-shot,granularity,5.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_162,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_162,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_162,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_162,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_162,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_162,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_163,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_163,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_163,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_163,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_163,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_163,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_163,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_163,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_163,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_164,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_164,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_164,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_164,initial,completeness,2.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_164,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_164,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_164,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_164,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_164,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_165,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_165,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_165,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_165,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_165,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_165,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_165,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_165,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_165,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_166,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_166,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_166,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_166,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_166,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_166,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_166,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_166,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_166,refined,granularity,2.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_167,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_167,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_167,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_167,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_167,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_167,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_167,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_167,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_167,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_168,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_168,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_168,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_168,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_168,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_168,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_168,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_168,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_168,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_169,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_169,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_169,few-shot,granularity,2.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_169,initial,completeness,2.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_169,initial,correctness,3.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_169,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_169,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_169,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_169,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_170,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_170,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_170,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_170,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_170,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_170,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_170,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_170,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_170,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_171,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_171,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_171,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_171,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_171,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_171,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_171,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_171,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_171,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_172,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_172,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_172,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_172,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_172,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_172,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_172,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_172,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_172,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_173,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_173,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_173,few-shot,granularity,2.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_173,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_173,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_173,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_173,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_173,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_173,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_174,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_174,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_174,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_174,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_174,initial,correctness,3.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_174,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_174,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_174,refined,correctness,3.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_174,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_175,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_175,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_175,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_175,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_175,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_175,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_175,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_175,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_175,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_176,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_176,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_176,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_176,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_176,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_176,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_176,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_176,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_176,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_177,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_177,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_177,few-shot,granularity,2.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_177,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_177,initial,correctness,3.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_177,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_177,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_177,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_177,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_178,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_178,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_178,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_178,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_178,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_178,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_178,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_178,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_178,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_179,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_179,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_179,few-shot,granularity,2.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_179,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_179,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_179,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_179,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_179,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_179,refined,granularity,3.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_180,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_180,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_180,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_180,initial,completeness,5.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_180,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_180,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_180,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_180,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_180,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_181,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_181,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_181,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_181,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_181,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_181,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_181,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_181,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_181,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_182,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_182,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_182,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_182,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_182,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_182,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_182,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_182,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_182,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_183,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_183,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_183,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_183,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_183,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_183,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_183,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_183,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_183,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_184,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_184,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_184,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_184,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_184,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_184,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_184,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_184,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_184,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_185,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_185,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_185,few-shot,granularity,2.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_185,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_185,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_185,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_185,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_185,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_185,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_186,few-shot,completeness,2.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_186,few-shot,correctness,3.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_186,few-shot,granularity,2.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_186,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_186,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_186,initial,granularity,3.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_186,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_186,refined,correctness,4.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_186,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_187,few-shot,completeness,3.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_187,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_187,few-shot,granularity,3.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_187,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_187,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_187,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_187,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_187,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_187,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_188,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_188,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_188,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_188,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_188,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_188,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_188,refined,completeness,5.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_188,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_188,refined,granularity,5.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_189,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_189,few-shot,correctness,4.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_189,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_189,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_189,initial,correctness,4.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_189,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_189,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_189,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_189,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_190,few-shot,completeness,5.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_190,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_190,few-shot,granularity,5.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_190,initial,completeness,4.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_190,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_190,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_190,refined,completeness,4.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_190,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_190,refined,granularity,4.0,1,1,GRASP-refined,Granularity
+deepseek-v3.2,task_191,few-shot,completeness,4.0,1,1,Few-shot Decomposer,Completeness
+deepseek-v3.2,task_191,few-shot,correctness,5.0,1,1,Few-shot Decomposer,Correctness
+deepseek-v3.2,task_191,few-shot,granularity,4.0,1,1,Few-shot Decomposer,Granularity
+deepseek-v3.2,task_191,initial,completeness,3.0,1,1,GRASP-initial,Completeness
+deepseek-v3.2,task_191,initial,correctness,5.0,1,1,GRASP-initial,Correctness
+deepseek-v3.2,task_191,initial,granularity,4.0,1,1,GRASP-initial,Granularity
+deepseek-v3.2,task_191,refined,completeness,3.0,1,1,GRASP-refined,Completeness
+deepseek-v3.2,task_191,refined,correctness,5.0,1,1,GRASP-refined,Correctness
+deepseek-v3.2,task_191,refined,granularity,4.0,1,1,GRASP-refined,Granularity

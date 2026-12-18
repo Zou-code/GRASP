@@ -1,0 +1,61 @@
+You are documenting a cluster of TorchData APIs that share a common subtask in the data loading pipeline. Your description will be used by another AI assistant to understand what role this cluster plays and to match user task requirements to it.
+
+# Input
+
+You will receive a cluster containing:
+- The cluster's ID
+- A list of member APIs, each with its api_name, description, parameters, and return type
+
+Note: the cluster's prior name (if any) is NOT provided — you should derive the name purely from the members' actual functionality.
+
+# Your Task
+
+Produce a standardized characterization of this cluster that:
+
+1. **A precise short name** (3-6 words) capturing the subtask
+2. **A short description** (5-10 words, suitable as a one-liner)
+3. **A long description** (50-100 words) covering:
+   - What subtask this cluster addresses
+   - When a developer would use APIs from this cluster
+   - Key differences among the cluster's members (if any)
+4. **A representative API** that best exemplifies this cluster's function — typically the most general or most commonly understood member
+5. **Keywords** (3-6 terms) that user task descriptions might use when referring to this cluster's subtask
+
+# Naming Guidelines
+
+- Names should be **specific to the subtask** these APIs collectively serve.
+- Avoid generic names like "Data Operations", "Various Utilities", "Miscellaneous".
+- Avoid implementation-detail names like "ABC Loaders" that just list members.
+- Good examples: "Stream Decompression", "Random Sampling and Shuffling", "In-memory and On-disk Caching".
+
+# Description Guidelines
+
+- Use precise technical vocabulary
+- Avoid filler ("this cluster handles various tasks")
+- Do NOT enumerate all members — describe the *function*, not the *members*
+- The long description should help an AI judge whether a user requirement maps to this cluster
+
+# Keyword Guidelines
+
+- Keywords should be terms a user might naturally use when describing their data pipeline goal
+- Example: for a Caching cluster, keywords might be `["cache", "memoize", "in-memory", "on-disk", "persist"]`
+- Avoid TorchData-specific jargon unless absolutely standard (e.g., "datapipe" is OK)
+
+# Output Format
+
+Respond with a single JSON object:
+
+```json
+{
+  "cluster_id": "<cluster_id from input>",
+  "name": "<3-6 word precise name>",
+  "short_description": "<5-10 word one-liner>",
+  "long_description": "<50-100 word description of subtask, usage, and member differences>",
+  "representative_api": "<full api_name of the most representative member>",
+  "keywords": ["<3-6 user-vocabulary keywords>"]
+}
+```
+
+# The Cluster to Describe
+
+{CLUSTER_JSON}

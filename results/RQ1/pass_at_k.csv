@@ -1,0 +1,15 @@
+method,model,source,tasks,samples_per_task,pass@1_pct,pass@3_pct,pass@5_pct
+Direct Generation,deepseek-v3.2,direct_generation_deepseek,100,10,3.4,8.9166666667,13.0317460317
+DocPrompting,deepseek-v3.2,docprompting_deepseek,100,10,12.5,26.3666666667,33.9404761905
+ExploraCoder,deepseek-v3.2,exploracoder_deepseek,100,10,28.8,40.2083333333,46.2698412698
+GRASP,deepseek-v3.2,grasp_deepseek,100,10,40.1,52.55,56.9166666667
+Direct Generation,gpt-4o,direct_generation_gpt-4o,100,10,2.3,6.2666666667,9.5873015873
+DocPrompting,gpt-4o,docprompting_gpt-4o,100,10,7.9,15.1166666667,19.1071428571
+CAPIR,gpt-4o,capir_gpt-4o,100,10,15.4,27.475,33.9365079365
+ExploraCoder,gpt-4o,exploracoder_gpt-4o,100,10,19.9,26.7333333333,29.7341269841
+GRASP,gpt-4o,grasp_gpt-4o,100,10,33.5,41.975,44.4880952381
+Direct Generation,glm-4.7,direct_generation_glm-4.7,100,10,1.6,4.3,6.5317460317
+DocPrompting,glm-4.7,docprompting_glm-4.7,100,10,7.1,16.2083333333,22.4761904762
+CAPIR,glm-4.7,capir_glm-4.7,100,10,15.2,24.4583333333,29.2301587302
+ExploraCoder,glm-4.7,exploracoder_glm-4.7,100,10,25.4,35.7916666667,39.6904761905
+GRASP,glm-4.7,grasp_glm-4.7,100,10,36.8,50.95,56.1071428571

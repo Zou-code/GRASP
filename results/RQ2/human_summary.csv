@@ -1,0 +1,10 @@
+variant,method,dimension,dimension_label,rating_count,mean,median,std,q1,q3,min,max
+few-shot,Few-shot Decomposer,correctness,Correctness,200,3.835,4.0,0.7815555934984045,3.0,4.0,2,5
+initial,GRASP-initial,correctness,Correctness,200,4.065,4.0,0.6805074961095631,4.0,5.0,3,5
+refined,GRASP-refined,correctness,Correctness,200,4.385,4.0,0.6393896272832293,4.0,5.0,3,5
+few-shot,Few-shot Decomposer,granularity,Granularity,200,3.195,3.0,0.854767887033385,3.0,4.0,1,5
+initial,GRASP-initial,granularity,Granularity,200,3.535,3.5,0.8259454761957606,3.0,4.0,2,5
+refined,GRASP-refined,granularity,Granularity,200,4.1,4.0,0.8796984407930183,4.0,5.0,2,5
+few-shot,Few-shot Decomposer,completeness,Completeness,200,3.115,3.0,0.925232552595243,3.0,4.0,1,5
+initial,GRASP-initial,completeness,Completeness,200,3.41,3.0,0.9414518884634825,3.0,4.0,1,5
+refined,GRASP-refined,completeness,Completeness,200,4.02,4.0,0.9294727526882913,3.0,5.0,1,5

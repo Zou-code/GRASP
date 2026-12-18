@@ -1,0 +1,1607 @@
+{
+  "version": "public-1",
+  "num_clusters": 25,
+  "num_edges": 76,
+  "num_edges_before_pruning": 194,
+  "total_transitions": 1560,
+  "sequence_stats": {
+    "num_sequences_input": 986,
+    "num_sequences_used": 986,
+    "num_unknown_api_occurrences": 0,
+    "avg_api_seq_length": 3.528397565922921,
+    "avg_cluster_seq_length_after_collapse": 2.582150101419878
+  },
+  "construction_params": {
+    "normalization": "conditional_probability",
+    "min_probability": 0.05,
+    "min_raw_count": 3,
+    "top_n_per_node": 8,
+    "collapse_consecutive": true
+  },
+  "nodes": [
+    {
+      "cluster_id": "C01",
+      "name": "File Listing Across Backends",
+      "short_description": "Lists files from various storage backends.",
+      "long_description": "This cluster addresses the subtask of listing files from different storage backends, including local directories, cloud services (e.g., Amazon S3), and specialized systems like AIStore. Developers use these APIs to enumerate files for further processing in data pipelines, such as filtering, loading, or transformation. The APIs differ in their supported storage systems and configuration options, such as recursive listing, filtering by masks, and backend-specific parameters (e.g., region for S3 or PathManager for IoPath). This cluster is essential for workflows requiring dynamic file discovery across heterogeneous storage environments.",
+      "representative_api": "torchdata.datapipes.iter.FileLister",
+      "keywords": [
+        "file listing",
+        "directory traversal",
+        "storage backends",
+        "cloud files",
+        "data discovery"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.AISFileLister",
+          "confidence": "high"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.FSSpecFileLister",
+          "confidence": "high"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.FileLister",
+          "confidence": "high"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.IoPathFileLister",
+          "confidence": "high",
+          "llm_reasoning": "This API lists files, aligning with 'File Listing'."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.S3FileLister",
+          "confidence": "high",
+          "llm_reasoning": "Lists files from S3, fits file listing cluster."
+        }
+      ]
+    },
+    {
+      "cluster_id": "C02",
+      "name": "File Loading and Streaming",
+      "short_description": "Load and stream files from sources.",
+      "long_description": "This cluster addresses the subtask of loading and streaming files from various storage backends or URLs into a data pipeline. Developers use these APIs when they need to fetch data from cloud storage (e.g., S3, AIStore, GDrive), HTTP endpoints, or local file systems and prepare it for downstream processing. Differences among members include the specific storage backend or protocol supported (e.g., S3, HTTP, fsspec, iopath) and the format of the returned data (e.g., file streams, bytes). These APIs are essential for integrating remote or distributed datasets into PyTorch workflows.",
+      "representative_api": "torchdata.datapipes.iter.FileOpener",
+      "keywords": [
+        "file loading",
+        "streaming",
+        "remote files",
+        "cloud storage",
+        "data fetching"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.AISFileLoader",
+          "confidence": "high"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.FSSpecFileOpener",
+          "confidence": "high"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.FileOpener",
+          "confidence": "high"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.GDriveReader",
+          "confidence": "high",
+          "llm_reasoning": "This API opens files from GDrive URLs, aligning with the 'File Opening' cluster."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.HttpReader",
+          "confidence": "high",
+          "llm_reasoning": "This API opens files from HTTP URLs, aligning with 'File Opening'."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.IoPathFileOpener",
+          "confidence": "high",
+          "llm_reasoning": "This API opens files, aligning with 'File Opening'."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.OnlineReader",
+          "confidence": "high",
+          "llm_reasoning": "This API opens files from remote URLs, aligning with 'File Opening'."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.S3FileLoader",
+          "confidence": "high",
+          "llm_reasoning": "Loads files from S3, fits file opening cluster."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.StreamReader",
+          "confidence": "medium",
+          "llm_reasoning": "Reads streams, similar to file opening operations."
+        },
+        {
+          "api_name": "torchdata.datapipes.utils.StreamWrapper",
+          "confidence": "medium",
+          "llm_reasoning": "Wraps file handler, fits file opening."
+        }
+      ]
+    },
+    {
+      "cluster_id": "C03",
+      "name": "Batching and Grouping Operations",
+      "short_description": "Batch, group, and shuffle data.",
+      "long_description": "This cluster addresses the subtask of organizing data into batches or groups for efficient processing in data pipelines. Developers use these APIs when they need to create mini-batches, group data by specific keys, shuffle data within batches, or undo batching for further processing. The cluster includes versatile batching methods (e.g., fixed-size, token-based, bucket-based), grouping by keys, and batch-level transformations like shuffling or collating. Key differences among members include the criteria for batching (size, tokens, sorting), grouping mechanisms, and post-batch operations like shuffling or unbatching.",
+      "representative_api": "torchdata.datapipes.iter.Batcher",
+      "keywords": [
+        "batching",
+        "grouping",
+        "shuffling",
+        "collation",
+        "data organization"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.BatchMapper",
+          "confidence": "high"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.Batcher",
+          "confidence": "high"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.BucketBatcher",
+          "confidence": "high"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.Collator",
+          "confidence": "high"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.Grouper",
+          "confidence": "high",
+          "llm_reasoning": "This API groups data into batches, fitting well within 'Batching and Collation'."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.InBatchShuffler",
+          "confidence": "high",
+          "llm_reasoning": "This API shuffles data within batches, aligning with 'Batching and Collation'."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.MaxTokenBucketizer",
+          "confidence": "high",
+          "llm_reasoning": "This API creates token-based batches, aligning with 'Batching and Collation'."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.UnBatcher",
+          "confidence": "high",
+          "llm_reasoning": "Unbatches data, fits batching and collation cluster."
+        },
+        {
+          "api_name": "torchdata.datapipes.map.Batcher",
+          "confidence": "high",
+          "llm_reasoning": "Creates batches, fits batching/collation."
+        }
+      ]
+    },
+    {
+      "cluster_id": "C04",
+      "name": "Stream Decompression and Archive Loading",
+      "short_description": "Decompresses streams and extracts archive contents.",
+      "long_description": "This cluster addresses the subtask of decompressing binary streams and extracting contents from various archive formats. Developers use these APIs when working with compressed data sources, such as bz2, rar, tar, xz, or zip files, in their data pipelines. Each API specializes in handling a specific compression or archive format, ensuring efficient extraction of data. The `Decompressor` API is more general, allowing for decompression of streams based on specified file types, while format-specific loaders like `TarArchiveLoader` or `ZipArchiveLoader` focus on archives with additional extraction logic. This cluster is essential for preprocessing compressed datasets.",
+      "representative_api": "torchdata.datapipes.iter.Decompressor",
+      "keywords": [
+        "decompress",
+        "extract",
+        "archive",
+        "compressed",
+        "binary streams"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.Bz2FileLoader",
+          "confidence": "high"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.Decompressor",
+          "confidence": "high"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.RarArchiveLoader",
+          "confidence": "high",
+          "llm_reasoning": "Decompresses rar files, fits decompression cluster."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.TarArchiveLoader",
+          "confidence": "high",
+          "llm_reasoning": "Decompresses tar files, fits decompression cluster."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.XzFileLoader",
+          "confidence": "high",
+          "llm_reasoning": "Decompresses xz files, fits decompression cluster."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.ZipArchiveLoader",
+          "confidence": "high",
+          "llm_reasoning": "Handles decompression of zip files, fits compression/decompression."
+        }
+      ]
+    },
+    {
+      "cluster_id": "C05",
+      "name": "Structured File Parsing and Aggregation",
+      "short_description": "Parse and aggregate structured file data.",
+      "long_description": "This cluster addresses the subtask of parsing structured data files (e.g., CSV, JSON) and aggregating or processing their contents for downstream tasks. Developers use these APIs when they need to extract, transform, or organize data from file streams in a structured format. Key differences among the members include the type of file format handled (CSV, JSON, plain text) and the level of processing (e.g., row-by-row parsing, line-by-line reading, or paragraph aggregation). These APIs are essential for preprocessing data in pipelines where structured file formats are common.",
+      "representative_api": "torchdata.datapipes.iter.CSVParser",
+      "keywords": [
+        "parse",
+        "structured files",
+        "CSV",
+        "JSON",
+        "aggregation"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.CSVDictParser",
+          "confidence": "high"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.CSVParser",
+          "confidence": "high"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.JsonParser",
+          "confidence": "high",
+          "llm_reasoning": "This API parses JSON files, aligning with 'CSV Parsing' as both involve structured data parsing."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.LineReader",
+          "confidence": "high",
+          "llm_reasoning": "This API reads lines from files, aligning with 'File Opening'.",
+          "my_note": "Move to Structured Data Parsing: LineReader parses bytes into lines, not file opening"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.ParagraphAggregator",
+          "confidence": "medium",
+          "llm_reasoning": "Aggregates lines into paragraphs, similar to data manipulation tasks.",
+          "my_note": "Move to Structured Data Parsing: aggregates lines into paragraphs"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C06",
+      "name": "Data Transformation and Filtering",
+      "short_description": "Transform or filter data elements.",
+      "long_description": "This cluster addresses the subtask of transforming or filtering data elements in a data pipeline. Developers use these APIs to apply custom functions to each element of a DataPipe, either to transform the data, filter out unwanted elements, or flatten nested outputs. The key differences among the members lie in their specific operations: `Filter` removes elements based on a condition, `Mapper` applies a function to transform elements, and `FlatMapper` both applies a function and flattens the resulting outputs. These APIs are essential for preprocessing and customizing data pipelines to meet specific requirements.",
+      "representative_api": "torchdata.datapipes.iter.Mapper",
+      "keywords": [
+        "transform",
+        "filter",
+        "map",
+        "preprocess",
+        "data pipeline"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.Filter",
+          "confidence": "high"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.FlatMapper",
+          "confidence": "high"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.Mapper",
+          "confidence": "high",
+          "llm_reasoning": "This API applies functions to data, aligning with 'Data Manipulation'."
+        },
+        {
+          "api_name": "torchdata.datapipes.map.Mapper",
+          "confidence": "high",
+          "llm_reasoning": "Applies function over items, fits data manipulation."
+        }
+      ]
+    },
+    {
+      "cluster_id": "C07",
+      "name": "Stream Forking and Multiplexing",
+      "short_description": "Split or merge Iterable DataPipes.",
+      "long_description": "This cluster addresses the subtask of splitting or merging Iterable DataPipes in a data loading pipeline. Developers use these APIs to create multiple child DataPipes from a single source (splitting) or combine multiple DataPipes into one (merging). Splitting can be based on classification functions, round-robin order, or duplication, while merging can involve sequential interleaving or weighted sampling. Key differences among members include the logic used for splitting (e.g., round-robin vs. classifier-based) and merging (e.g., sequential vs. weighted sampling). These APIs are essential for complex data routing and aggregation workflows.",
+      "representative_api": "torchdata.datapipes.iter.Demultiplexer",
+      "keywords": [
+        "split",
+        "merge",
+        "routing",
+        "aggregation",
+        "DataPipe"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.Demultiplexer",
+          "confidence": "high"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.Forker",
+          "confidence": "high"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.Multiplexer",
+          "confidence": "high",
+          "llm_reasoning": "This API splits data streams, aligning with 'Data Duplication and Splitting'."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.MultiplexerLongest",
+          "confidence": "high",
+          "llm_reasoning": "This API splits data streams, aligning with 'Data Duplication and Splitting'."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.RoundRobinDemultiplexer",
+          "confidence": "high",
+          "llm_reasoning": "Demultiplexing is a form of data splitting."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.SampleMultiplexer",
+          "confidence": "medium",
+          "llm_reasoning": "Samples data, similar to data duplication and splitting."
+        }
+      ]
+    },
+    {
+      "cluster_id": "C08",
+      "name": "Stream Concatenation and Zipping",
+      "short_description": "Combine or separate data streams.",
+      "long_description": "This cluster addresses the subtask of merging multiple data streams into one or splitting a single stream into multiple streams based on structure. Developers use these APIs when they need to aggregate data from multiple sources or decompose structured data into separate components for further processing. Key differences among the members include whether they operate on Iterable or Map DataPipes, and whether they concatenate, zip, or unzip data streams. These APIs are essential for flexible data pipeline construction and manipulation in TorchData workflows.",
+      "representative_api": "torchdata.datapipes.iter.Concater",
+      "keywords": [
+        "merge",
+        "split",
+        "concatenate",
+        "zip",
+        "unzip",
+        "datapipe"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.Concater",
+          "confidence": "high"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.UnZipper",
+          "confidence": "medium",
+          "llm_reasoning": "Unzipping is a form of data splitting.",
+          "my_note": "Move to Concatenation/Zipping cluster (inverse of Zipper)"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.Zipper",
+          "confidence": "high",
+          "llm_reasoning": "Aggregates elements, similar to concatenation/enumeration."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.ZipperLongest",
+          "confidence": "high",
+          "llm_reasoning": "Aggregates elements, similar to concatenation/enumeration."
+        },
+        {
+          "api_name": "torchdata.datapipes.map.Concater",
+          "confidence": "high",
+          "llm_reasoning": "Concatenates data, fits concatenation/enumeration."
+        },
+        {
+          "api_name": "torchdata.datapipes.map.UnZipper",
+          "confidence": "high",
+          "llm_reasoning": "Unpacks sequences, fits duplication/splitting.",
+          "my_note": "Move to Concatenation/Zipping cluster"
+        },
+        {
+          "api_name": "torchdata.datapipes.map.Zipper",
+          "confidence": "high",
+          "llm_reasoning": "Aggregates elements, fits concatenation/enumeration."
+        }
+      ]
+    },
+    {
+      "cluster_id": "C09",
+      "name": "Flexible Data Saving Utilities",
+      "short_description": "Save data to various storage backends.",
+      "long_description": "This cluster addresses the subtask of saving data from a DataPipe to different storage backends, such as local disk, fsspec-compatible systems, or iopath-managed paths. Developers use these APIs when they need to persist processed data or intermediate results to specific file systems or storage formats. The key differences among the members lie in the storage backend they target: `Saver` is for local file systems, `FSSpecSaver` supports fsspec-compatible systems, and `IoPathSaver` integrates with iopath for advanced path management. These APIs provide flexibility in specifying file paths, modes, and connection options.",
+      "representative_api": "torchdata.datapipes.iter.Saver",
+      "keywords": [
+        "save",
+        "persist",
+        "file system",
+        "storage",
+        "data saving"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.FSSpecSaver",
+          "confidence": "high",
+          "llm_reasoning": "This API focuses on saving data, a distinct subtask not covered by existing clusters."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.IoPathSaver",
+          "confidence": "high",
+          "llm_reasoning": "This API saves data, aligning with the newly created 'File Saving' cluster."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.Saver",
+          "confidence": "high",
+          "llm_reasoning": "Saves data to disk, fits file saving cluster."
+        }
+      ]
+    },
+    {
+      "cluster_id": "C10",
+      "name": "File Integrity Validation",
+      "short_description": "Validates file integrity via hashing.",
+      "long_description": "This cluster addresses the subtask of ensuring file integrity by computing and verifying hashes for files in a data pipeline. Developers use APIs from this cluster when they need to confirm that files have not been corrupted or tampered with during transfer or preprocessing. The cluster is particularly useful in scenarios where data consistency and security are critical, such as handling sensitive datasets or verifying downloaded files. The HashChecker API exemplifies this functionality by allowing users to specify hash types and rewind streams for verification. It supports flexible hash validation for both seekable and non-seekable streams.",
+      "representative_api": "torchdata.datapipes.iter.HashChecker",
+      "keywords": [
+        "hash",
+        "file integrity",
+        "validation",
+        "checksum",
+        "data security"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.HashChecker",
+          "confidence": "high",
+          "llm_reasoning": "This API checks data integrity, a unique subtask not covered by existing clusters."
+        }
+      ]
+    },
+    {
+      "cluster_id": "C11",
+      "name": "Dataset Integration and Streaming",
+      "short_description": "Load and stream datasets from external sources.",
+      "long_description": "This cluster addresses the subtask of integrating and streaming datasets from external sources, such as HuggingFace datasets or tar archives. Developers use these APIs when they need to seamlessly load datasets into their data pipeline, often in an iterable format for efficient processing. The key difference among the members lies in the type of external source they handle: HuggingFaceHubReader is specialized for HuggingFace datasets, while WebDataset processes datasets stored as tar archives. These APIs simplify dataset ingestion by abstracting source-specific details and providing a unified interface for streaming data.",
+      "representative_api": "torchdata.datapipes.iter.HuggingFaceHubReader",
+      "keywords": [
+        "dataset loading",
+        "streaming",
+        "external sources",
+        "HuggingFace",
+        "tar archives"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.HuggingFaceHubReader",
+          "confidence": "high",
+          "llm_reasoning": "This API retrieves datasets, a distinct subtask not covered by existing clusters."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.WebDataset",
+          "confidence": "medium",
+          "llm_reasoning": "Handles datasets, fits dataset retrieval cluster."
+        }
+      ]
+    },
+    {
+      "cluster_id": "C12",
+      "name": "Key-based Data Joining",
+      "short_description": "Join data by matching keys.",
+      "long_description": "This cluster addresses the subtask of joining data from two DataPipes based on matching keys. Developers use these APIs when they need to combine data from two sources where items can be matched via a key, such as merging metadata with raw data or aligning datasets. The key difference between the members lies in the type of DataPipe used for the reference: IterKeyZipper works with IterDataPipes, while MapKeyZipper uses MapDataPipes. Both allow customization of key extraction and merging logic, making them flexible for various data integration tasks.",
+      "representative_api": "torchdata.datapipes.iter.IterKeyZipper",
+      "keywords": [
+        "join",
+        "merge",
+        "key-based",
+        "data integration",
+        "zip"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.IterKeyZipper",
+          "confidence": "high",
+          "llm_reasoning": "This API joins data streams by keys, a distinct subtask not covered by existing clusters."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.MapKeyZipper",
+          "confidence": "high",
+          "llm_reasoning": "This API joins data streams by keys, aligning with 'Data Joining'."
+        }
+      ]
+    },
+    {
+      "cluster_id": "C13",
+      "name": "Memory Pinning and Prefetching",
+      "short_description": "Optimize data transfer via memory pinning.",
+      "long_description": "This cluster addresses the subtask of optimizing data transfer between CPU and GPU by prefetching data and moving it to pinned memory. Developers use these APIs when working with GPU-accelerated pipelines to reduce latency and improve throughput during data loading. The cluster includes utilities for prefetching data into buffers and pinning memory for efficient transfer. Key differences among members include whether they handle individual elements or batches, and whether they provide general-purpose utilities or integrate directly with DataPipes.",
+      "representative_api": "torchdata.datapipes.iter.PinMemory",
+      "keywords": [
+        "pin memory",
+        "prefetch",
+        "buffering",
+        "GPU transfer",
+        "data loading"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.PinMemory",
+          "confidence": "high",
+          "llm_reasoning": "Handles memory pinning, distinct from existing clusters."
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.Prefetcher",
+          "confidence": "high",
+          "llm_reasoning": "Prefetching is a memory management operation."
+        },
+        {
+          "api_name": "torchdata.datapipes.utils.pin_memory_fn",
+          "confidence": "high",
+          "llm_reasoning": "Moves data to pinned memory, fits memory management."
+        }
+      ]
+    },
+    {
+      "cluster_id": "C14",
+      "name": "Stream Decoding with Routing",
+      "short_description": "Decodes binary streams with handler routing.",
+      "long_description": "This cluster addresses the subtask of decoding binary streams from input data pipelines, with the ability to route decoding tasks to specific handlers based on criteria such as file extensions. Developers use APIs from this cluster when they need to process raw binary data (e.g., images, text files) and convert it into usable formats while maintaining flexibility in handling different types of data. The key feature is the routing mechanism, which allows prioritization and customization of decoding logic. The cluster's member supports user-defined handlers and dynamic dispatching based on pathname-derived keys.",
+      "representative_api": "torchdata.datapipes.iter.RoutedDecoder",
+      "keywords": [
+        "decode",
+        "binary streams",
+        "routing",
+        "handlers",
+        "file extension"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.RoutedDecoder",
+          "confidence": "high",
+          "llm_reasoning": "Decodes binary streams, distinct from existing clusters."
+        }
+      ]
+    },
+    {
+      "cluster_id": "C15",
+      "name": "Data Pipeline Visualization",
+      "short_description": "Visualize data pipelines as graphs.",
+      "long_description": "This cluster addresses the subtask of visualizing data pipelines by converting them into graph representations. Developers use this functionality to debug, analyze, or document the structure and flow of their data processing pipelines. The visualization highlights the relationships between different DataPipes, making it easier to understand complex pipelines. The primary API in this cluster allows optional inclusion of internal DataPipes for deeper inspection. This is particularly useful when troubleshooting or optimizing data pipelines in TorchData.",
+      "representative_api": "torchdata.datapipes.utils.to_graph",
+      "keywords": [
+        "visualize",
+        "graph",
+        "pipeline",
+        "debug",
+        "datapipe"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.utils.to_graph",
+          "confidence": "high",
+          "llm_reasoning": "Visualizes DataPipe graph, unique subtask."
+        }
+      ]
+    },
+    {
+      "cluster_id": "C16",
+      "name": "Data Loading Reading Services",
+      "short_description": "Manage data loading processes and environments.",
+      "long_description": "This cluster addresses the subtask of managing and configuring the data loading process in TorchData pipelines. It provides different strategies for handling data loading, such as distributed sharding, multiprocessing, and sequential composition of services. Developers use these APIs to optimize data loading for specific runtime environments, ensuring efficient and scalable data processing. Key differences among the members include support for distributed environments (DistributedReadingService), multiprocessing with worker customization (MultiProcessingReadingService), and sequential composition of multiple services (SequentialReadingService). These APIs are essential for tailoring data loading to diverse computational setups.",
+      "representative_api": "torchdata.dataloader2.DistributedReadingService",
+      "keywords": [
+        "data loading",
+        "distributed",
+        "multiprocessing",
+        "reading services",
+        "data pipeline"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.dataloader2.DistributedReadingService",
+          "confidence": "high",
+          "llm_reasoning": "Handles distributed sharding, unique subtask."
+        },
+        {
+          "api_name": "torchdata.dataloader2.MultiProcessingReadingService",
+          "confidence": "high",
+          "llm_reasoning": "Spawns worker processes, fits distributed data loading."
+        },
+        {
+          "api_name": "torchdata.dataloader2.SequentialReadingService",
+          "confidence": "high",
+          "llm_reasoning": "Executes reading services sequentially, fits distributed data loading."
+        }
+      ]
+    },
+    {
+      "cluster_id": "C17",
+      "name": "DataPipe Element Selection and Manipulation",
+      "short_description": "Select, slice, drop, or modify DataPipe elements.",
+      "long_description": "This cluster addresses the subtask of selecting, slicing, dropping, or modifying elements within a DataPipe. Developers use these APIs to refine or preprocess data streams by extracting specific subsets, flattening nested structures, or setting metadata like length. These operations are essential for tailoring data pipelines to specific requirements, such as limiting dataset size, removing irrelevant columns, or reshaping data. Key differences among members include their focus: some operate on indices (e.g., Dropper, Slicer), while others modify metadata (e.g., LengthSetter) or structure (e.g., Flattener). These APIs are versatile tools for customizing data pipelines efficiently.",
+      "representative_api": "torchdata.datapipes.iter.Slicer",
+      "keywords": [
+        "slice",
+        "drop",
+        "select",
+        "flatten",
+        "subset",
+        "modify"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.Dropper",
+          "confidence": "high",
+          "my_note": "Move to Data Reshaping cluster"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.Flattener",
+          "confidence": "high",
+          "my_note": "Move to Data Reshaping cluster"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.Header",
+          "confidence": "high",
+          "llm_reasoning": "This API manipulates data by limiting elements, fitting within 'Data Manipulation'.",
+          "my_note": "Move to Data Reshaping cluster (truncates stream)"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.LengthSetter",
+          "confidence": "high",
+          "llm_reasoning": "This API manipulates data length, aligning with 'Data Manipulation'.",
+          "my_note": "Move to Data Reshaping cluster"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.Slicer",
+          "confidence": "medium",
+          "llm_reasoning": "Slicing is a form of data manipulation.",
+          "my_note": "Move to Data Reshaping cluster"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C18",
+      "name": "Data Sampling and Shuffling",
+      "short_description": "Control sampling and shuffling behavior.",
+      "long_description": "This cluster addresses the subtask of sampling and shuffling data within a data pipeline. Developers use these APIs to introduce randomness, control data order, or create specific sampling strategies for their datasets. The cluster includes tools for shuffling data in both iterative and map-style pipelines, as well as sampling elements based on custom or default strategies. Key differences among members include their compatibility with different DataPipe types (IterDataPipe vs. MapDataPipe) and the level of control provided, such as buffer size for shuffling or custom sampler classes for sampling.",
+      "representative_api": "torchdata.datapipes.iter.Shuffler",
+      "keywords": [
+        "shuffle",
+        "sample",
+        "randomize",
+        "data order",
+        "buffer"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.dataloader2.adapter.Shuffle",
+          "confidence": "high",
+          "llm_reasoning": "Controls shuffling, fits data manipulation.",
+          "my_note": "Move to Sampling/Shuffling cluster"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.Sampler",
+          "confidence": "medium",
+          "llm_reasoning": "Sampling is a form of data manipulation.",
+          "my_note": "Move to Sampling/Shuffling cluster"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.Shuffler",
+          "confidence": "medium",
+          "llm_reasoning": "Shuffling is a form of data manipulation.",
+          "my_note": "Move to Sampling/Shuffling cluster (per LLM issue I003)"
+        },
+        {
+          "api_name": "torchdata.datapipes.map.Shuffler",
+          "confidence": "high",
+          "llm_reasoning": "Shuffles data, fits data manipulation.",
+          "my_note": "Move to Sampling/Shuffling cluster"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C19",
+      "name": "Iterable and Map DataPipe Wrappers",
+      "short_description": "Wrap and convert between DataPipe types.",
+      "long_description": "This cluster addresses the creation and conversion of DataPipes, specifically wrapping iterable or sequence objects into IterDataPipes or MapDataPipes, and converting between these two types. Developers use these APIs when they need to adapt their data sources or pipelines to match the expected interface of downstream processing steps. Key differences among the members include whether they handle iterable or sequence objects, and whether they perform wrapping or conversion. These utilities are foundational for constructing flexible and interoperable data pipelines in TorchData.",
+      "representative_api": "torchdata.datapipes.iter.IterableWrapper",
+      "keywords": [
+        "wrap",
+        "convert",
+        "iterable",
+        "map",
+        "datapipe"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.IterableWrapper",
+          "confidence": "high",
+          "llm_reasoning": "This API wraps data for manipulation, aligning with 'Data Manipulation'.",
+          "my_note": "Move to Wrapping/Conversion cluster"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.MapToIterConverter",
+          "confidence": "high",
+          "llm_reasoning": "This API converts data formats, aligning with 'Data Manipulation'.",
+          "my_note": "Move to Wrapping/Conversion cluster"
+        },
+        {
+          "api_name": "torchdata.datapipes.map.IterToMapConverter",
+          "confidence": "medium",
+          "llm_reasoning": "Converts iterable to map, fits data manipulation.",
+          "my_note": "Move to Wrapping/Conversion cluster"
+        },
+        {
+          "api_name": "torchdata.datapipes.map.SequenceWrapper",
+          "confidence": "medium",
+          "llm_reasoning": "Wraps sequence, fits data manipulation.",
+          "my_note": "Move to Wrapping/Conversion cluster"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C20",
+      "name": "Data Sharding and Splitting",
+      "short_description": "Split and shard data for pipelines.",
+      "long_description": "This cluster addresses the subtask of dividing data into subsets for efficient processing in data pipelines. Developers use these APIs when they need to split data randomly, shard data across workers, or distribute data in a round-robin manner for multiprocessing. The APIs differ in their approach: `RandomSplitter` splits data probabilistically based on weights, `ShardingFilter` shards data for distributed processing, and `ShardingRoundRobinDispatcher` ensures round-robin distribution of data among workers. These tools are essential for parallelized and distributed data processing workflows, ensuring balanced and efficient data handling.",
+      "representative_api": "torchdata.datapipes.iter.RandomSplitter",
+      "keywords": [
+        "split",
+        "shard",
+        "distributed",
+        "parallel",
+        "random"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.RandomSplitter",
+          "confidence": "medium",
+          "llm_reasoning": "Splits data randomly, similar to data duplication and splitting.",
+          "my_note": "Move to Data Splitting and Sharding cluster"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.ShardingFilter",
+          "confidence": "medium",
+          "llm_reasoning": "Sharding is a form of data splitting.",
+          "my_note": "Move to Data Splitting and Sharding cluster"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.ShardingRoundRobinDispatcher",
+          "confidence": "medium",
+          "llm_reasoning": "Round-robin dispatching is a form of data splitting.",
+          "my_note": "Move to Data Splitting and Sharding cluster"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C21",
+      "name": "Data Cycling and Repetition",
+      "short_description": "Repeat or cycle data elements.",
+      "long_description": "This cluster addresses the subtask of repeating or cycling through data elements in a data pipeline. Developers use these APIs when they need to either cycle through an entire dataset multiple times or repeat individual elements a specified number of times. The key difference between the members is their granularity: `Cycler` cycles through the entire dataset, while `Repeater` repeats each individual element before moving to the next. These APIs are useful for tasks like data augmentation, reinforcement learning, or ensuring sufficient data availability during training.",
+      "representative_api": "torchdata.datapipes.iter.Cycler",
+      "keywords": [
+        "cycle",
+        "repeat",
+        "data augmentation",
+        "iteration",
+        "looping"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.Cycler",
+          "confidence": "high",
+          "my_note": "Move to Data Cycling and Repetition cluster"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.Repeater",
+          "confidence": "medium",
+          "llm_reasoning": "Repeats data, akin to duplication operations.",
+          "my_note": "Move to Data Cycling and Repetition cluster"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C22",
+      "name": "Data Indexing and Enumeration",
+      "short_description": "Adds indices to data pipeline elements.",
+      "long_description": "This cluster addresses the subtask of adding indices to elements in a data pipeline, enabling developers to track the position of each element. These APIs are useful when the order or position of data items is important, such as for debugging, data alignment, or downstream processing that requires indexed data. The key difference between the members lies in their output format: `Enumerator` adds a positional index starting from a specified value, while `IndexAdder` allows naming the index key and works specifically with dictionary-like data structures.",
+      "representative_api": "torchdata.datapipes.iter.Enumerator",
+      "keywords": [
+        "indexing",
+        "enumeration",
+        "data position",
+        "data tracking",
+        "pipeline order"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.Enumerator",
+          "confidence": "high",
+          "my_note": "Move to Data Indexing and Enumeration cluster"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.IndexAdder",
+          "confidence": "high",
+          "llm_reasoning": "This API adds indices to data, aligning with 'Data Concatenation and Enumeration'.",
+          "my_note": "Move to Data Indexing and Enumeration cluster"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C23",
+      "name": "Data Caching and Timeout Management",
+      "short_description": "Manage caching in memory or on disk.",
+      "long_description": "This cluster addresses the subtask of caching data during the data loading pipeline, either in memory or on disk, to improve performance and manage resource usage. Developers use these APIs when they need to store intermediate results or outputs from DataPipes for reuse, especially when dealing with expensive operations like downloading or decompressing files. The cluster also includes functionality for controlling cache timeout behavior. Key differences among members include the caching location (in-memory vs. on-disk) and the ability to set timeout parameters for cached files. These APIs are essential for optimizing pipelines with high I/O or computational costs.",
+      "representative_api": "torchdata.datapipes.iter.OnDiskCacheHolder",
+      "keywords": [
+        "cache",
+        "in-memory",
+        "on-disk",
+        "timeout",
+        "performance",
+        "data storage"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.dataloader2.adapter.CacheTimeout",
+          "confidence": "medium",
+          "llm_reasoning": "Controls cache timeouts, fits concatenation/enumeration.",
+          "my_note": "Move to Caching cluster"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.EndOnDiskCacheHolder",
+          "confidence": "medium",
+          "llm_reasoning": "Primarily for caching, but involves concatenating results to disk.",
+          "my_note": "Move to Caching cluster"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.InMemoryCacheHolder",
+          "confidence": "high",
+          "llm_reasoning": "This API caches data in memory, aligning with 'Data Concatenation and Enumeration'.",
+          "my_note": "Move to Caching cluster"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.OnDiskCacheHolder",
+          "confidence": "high",
+          "llm_reasoning": "This API caches data on disk, aligning with 'Data Concatenation and Enumeration'.",
+          "my_note": "Move to Caching cluster"
+        },
+        {
+          "api_name": "torchdata.datapipes.map.InMemoryCacheHolder",
+          "confidence": "high",
+          "llm_reasoning": "Stores elements in memory, fits concatenation/enumeration.",
+          "my_note": "Move to Caching cluster"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C24",
+      "name": "DataFrame Creation and Transformation",
+      "short_description": "Create and transform TorchArrow DataFrames.",
+      "long_description": "This cluster addresses the subtask of creating and transforming TorchArrow DataFrames from various data sources. Developers use these APIs when they need to batch, structure, or load data into columnar formats for efficient processing and analysis. The APIs differ in their input sources and processing logic: `DataFrameMaker` batches raw rows into DataFrames, `ParquetDataFrameLoader` loads DataFrames from Parquet files, and `Rows2Columnar` converts row-based batches into columnar dictionaries. These tools are essential for workflows involving columnar data manipulation, especially when leveraging TorchArrow's capabilities.",
+      "representative_api": "torchdata.datapipes.iter.DataFrameMaker",
+      "keywords": [
+        "dataframe",
+        "columnar",
+        "batching",
+        "TorchArrow",
+        "parquet",
+        "transformation"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.datapipes.iter.DataFrameMaker",
+          "confidence": "medium",
+          "llm_reasoning": "While primarily for DataFrame creation, it involves batching rows of data.",
+          "my_note": "Move to DataFrame Operations cluster (per LLM issue I005)"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.ParquetDataFrameLoader",
+          "confidence": "medium",
+          "llm_reasoning": "Loads data into DataFrames, akin to batching and collation.",
+          "my_note": "Move to DataFrame Operations cluster (per LLM issue I005)"
+        },
+        {
+          "api_name": "torchdata.datapipes.iter.Rows2Columnar",
+          "confidence": "medium",
+          "llm_reasoning": "Transforms rows to columnar format, similar to collation.",
+          "my_note": "Move to DataFrame Operations cluster (per LLM issue I005)"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C25",
+      "name": "DataPipe Graph Manipulation",
+      "short_description": "Analyze and modify DataPipe graphs.",
+      "long_description": "This cluster addresses the subtask of analyzing, traversing, and modifying the graph structure of DataPipes in TorchData. Developers use these APIs when they need to inspect the relationships between DataPipes, extract specific DataPipes, or modify the graph by removing or replacing nodes. Key differences among the members include whether they focus on traversal, listing, or structural modifications. For example, `traverse_dps` extracts the entire graph, while `replace_dp` modifies it by substituting a node. These APIs are essential for advanced customization of data loading pipelines.",
+      "representative_api": "torchdata.dataloader2.graph.traverse_dps",
+      "keywords": [
+        "DataPipe",
+        "graph",
+        "traverse",
+        "modify",
+        "inspect"
+      ],
+      "members": [
+        {
+          "api_name": "torchdata.dataloader2.graph.find_dps",
+          "confidence": "medium",
+          "llm_reasoning": "Finds DataPipe instances, fits visualization.",
+          "my_note": "Move to Graph Operations cluster (per LLM issue I010)"
+        },
+        {
+          "api_name": "torchdata.dataloader2.graph.list_dps",
+          "confidence": "medium",
+          "llm_reasoning": "Lists DataPipe instances, fits visualization.",
+          "my_note": "Move to Graph Operations cluster (per LLM issue I010)"
+        },
+        {
+          "api_name": "torchdata.dataloader2.graph.remove_dp",
+          "confidence": "medium",
+          "llm_reasoning": "Removes DataPipe, fits visualization.",
+          "my_note": "Move to Graph Operations cluster (per LLM issue I010)"
+        },
+        {
+          "api_name": "torchdata.dataloader2.graph.replace_dp",
+          "confidence": "medium",
+          "llm_reasoning": "Replaces DataPipe, fits visualization.",
+          "my_note": "Move to Graph Operations cluster (per LLM issue I010)"
+        },
+        {
+          "api_name": "torchdata.dataloader2.graph.traverse_dps",
+          "confidence": "medium",
+          "llm_reasoning": "Traverses DataPipe graph, fits visualization.",
+          "my_note": "Move to Graph Operations cluster (per LLM issue I010)"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "C01",
+      "target": "C02",
+      "probability": 0.300885,
+      "raw_count": 34,
+      "out_degree_total": 113
+    },
+    {
+      "source": "C01",
+      "target": "C06",
+      "probability": 0.221239,
+      "raw_count": 25,
+      "out_degree_total": 113
+    },
+    {
+      "source": "C01",
+      "target": "C18",
+      "probability": 0.115044,
+      "raw_count": 13,
+      "out_degree_total": 113
+    },
+    {
+      "source": "C01",
+      "target": "C20",
+      "probability": 0.097345,
+      "raw_count": 11,
+      "out_degree_total": 113
+    },
+    {
+      "source": "C01",
+      "target": "C07",
+      "probability": 0.088496,
+      "raw_count": 10,
+      "out_degree_total": 113
+    },
+    {
+      "source": "C01",
+      "target": "C19",
+      "probability": 0.079646,
+      "raw_count": 9,
+      "out_degree_total": 113
+    },
+    {
+      "source": "C01",
+      "target": "C08",
+      "probability": 0.061947,
+      "raw_count": 7,
+      "out_degree_total": 113
+    },
+    {
+      "source": "C02",
+      "target": "C06",
+      "probability": 0.294118,
+      "raw_count": 55,
+      "out_degree_total": 187
+    },
+    {
+      "source": "C02",
+      "target": "C23",
+      "probability": 0.176471,
+      "raw_count": 33,
+      "out_degree_total": 187
+    },
+    {
+      "source": "C02",
+      "target": "C05",
+      "probability": 0.165775,
+      "raw_count": 31,
+      "out_degree_total": 187
+    },
+    {
+      "source": "C02",
+      "target": "C20",
+      "probability": 0.085561,
+      "raw_count": 16,
+      "out_degree_total": 187
+    },
+    {
+      "source": "C02",
+      "target": "C04",
+      "probability": 0.069519,
+      "raw_count": 13,
+      "out_degree_total": 187
+    },
+    {
+      "source": "C03",
+      "target": "C06",
+      "probability": 0.43038,
+      "raw_count": 34,
+      "out_degree_total": 79
+    },
+    {
+      "source": "C03",
+      "target": "C17",
+      "probability": 0.113924,
+      "raw_count": 9,
+      "out_degree_total": 79
+    },
+    {
+      "source": "C03",
+      "target": "C18",
+      "probability": 0.113924,
+      "raw_count": 9,
+      "out_degree_total": 79
+    },
+    {
+      "source": "C03",
+      "target": "C08",
+      "probability": 0.088608,
+      "raw_count": 7,
+      "out_degree_total": 79
+    },
+    {
+      "source": "C03",
+      "target": "C13",
+      "probability": 0.075949,
+      "raw_count": 6,
+      "out_degree_total": 79
+    },
+    {
+      "source": "C03",
+      "target": "C04",
+      "probability": 0.050633,
+      "raw_count": 4,
+      "out_degree_total": 79
+    },
+    {
+      "source": "C03",
+      "target": "C16",
+      "probability": 0.050633,
+      "raw_count": 4,
+      "out_degree_total": 79
+    },
+    {
+      "source": "C04",
+      "target": "C02",
+      "probability": 0.396226,
+      "raw_count": 21,
+      "out_degree_total": 53
+    },
+    {
+      "source": "C04",
+      "target": "C06",
+      "probability": 0.339623,
+      "raw_count": 18,
+      "out_degree_total": 53
+    },
+    {
+      "source": "C04",
+      "target": "C07",
+      "probability": 0.075472,
+      "raw_count": 4,
+      "out_degree_total": 53
+    },
+    {
+      "source": "C04",
+      "target": "C11",
+      "probability": 0.075472,
+      "raw_count": 4,
+      "out_degree_total": 53
+    },
+    {
+      "source": "C04",
+      "target": "C18",
+      "probability": 0.075472,
+      "raw_count": 4,
+      "out_degree_total": 53
+    },
+    {
+      "source": "C05",
+      "target": "C06",
+      "probability": 0.349398,
+      "raw_count": 29,
+      "out_degree_total": 83
+    },
+    {
+      "source": "C05",
+      "target": "C02",
+      "probability": 0.240964,
+      "raw_count": 20,
+      "out_degree_total": 83
+    },
+    {
+      "source": "C05",
+      "target": "C20",
+      "probability": 0.108434,
+      "raw_count": 9,
+      "out_degree_total": 83
+    },
+    {
+      "source": "C05",
+      "target": "C19",
+      "probability": 0.072289,
+      "raw_count": 6,
+      "out_degree_total": 83
+    },
+    {
+      "source": "C06",
+      "target": "C03",
+      "probability": 0.205298,
+      "raw_count": 62,
+      "out_degree_total": 302
+    },
+    {
+      "source": "C06",
+      "target": "C05",
+      "probability": 0.168874,
+      "raw_count": 51,
+      "out_degree_total": 302
+    },
+    {
+      "source": "C06",
+      "target": "C18",
+      "probability": 0.145695,
+      "raw_count": 44,
+      "out_degree_total": 302
+    },
+    {
+      "source": "C06",
+      "target": "C04",
+      "probability": 0.07947,
+      "raw_count": 24,
+      "out_degree_total": 302
+    },
+    {
+      "source": "C06",
+      "target": "C08",
+      "probability": 0.072848,
+      "raw_count": 22,
+      "out_degree_total": 302
+    },
+    {
+      "source": "C07",
+      "target": "C06",
+      "probability": 0.352941,
+      "raw_count": 18,
+      "out_degree_total": 51
+    },
+    {
+      "source": "C07",
+      "target": "C08",
+      "probability": 0.254902,
+      "raw_count": 13,
+      "out_degree_total": 51
+    },
+    {
+      "source": "C07",
+      "target": "C01",
+      "probability": 0.098039,
+      "raw_count": 5,
+      "out_degree_total": 51
+    },
+    {
+      "source": "C07",
+      "target": "C12",
+      "probability": 0.078431,
+      "raw_count": 4,
+      "out_degree_total": 51
+    },
+    {
+      "source": "C07",
+      "target": "C21",
+      "probability": 0.078431,
+      "raw_count": 4,
+      "out_degree_total": 51
+    },
+    {
+      "source": "C07",
+      "target": "C19",
+      "probability": 0.058824,
+      "raw_count": 3,
+      "out_degree_total": 51
+    },
+    {
+      "source": "C08",
+      "target": "C06",
+      "probability": 0.517241,
+      "raw_count": 45,
+      "out_degree_total": 87
+    },
+    {
+      "source": "C08",
+      "target": "C07",
+      "probability": 0.114943,
+      "raw_count": 10,
+      "out_degree_total": 87
+    },
+    {
+      "source": "C08",
+      "target": "C20",
+      "probability": 0.08046,
+      "raw_count": 7,
+      "out_degree_total": 87
+    },
+    {
+      "source": "C08",
+      "target": "C03",
+      "probability": 0.057471,
+      "raw_count": 5,
+      "out_degree_total": 87
+    },
+    {
+      "source": "C09",
+      "target": "C06",
+      "probability": 0.666667,
+      "raw_count": 4,
+      "out_degree_total": 6
+    },
+    {
+      "source": "C11",
+      "target": "C06",
+      "probability": 0.52,
+      "raw_count": 13,
+      "out_degree_total": 25
+    },
+    {
+      "source": "C11",
+      "target": "C04",
+      "probability": 0.16,
+      "raw_count": 4,
+      "out_degree_total": 25
+    },
+    {
+      "source": "C11",
+      "target": "C18",
+      "probability": 0.16,
+      "raw_count": 4,
+      "out_degree_total": 25
+    },
+    {
+      "source": "C12",
+      "target": "C06",
+      "probability": 0.809524,
+      "raw_count": 17,
+      "out_degree_total": 21
+    },
+    {
+      "source": "C17",
+      "target": "C08",
+      "probability": 0.416667,
+      "raw_count": 10,
+      "out_degree_total": 24
+    },
+    {
+      "source": "C17",
+      "target": "C03",
+      "probability": 0.166667,
+      "raw_count": 4,
+      "out_degree_total": 24
+    },
+    {
+      "source": "C17",
+      "target": "C07",
+      "probability": 0.125,
+      "raw_count": 3,
+      "out_degree_total": 24
+    },
+    {
+      "source": "C18",
+      "target": "C20",
+      "probability": 0.241379,
+      "raw_count": 35,
+      "out_degree_total": 145
+    },
+    {
+      "source": "C18",
+      "target": "C06",
+      "probability": 0.213793,
+      "raw_count": 31,
+      "out_degree_total": 145
+    },
+    {
+      "source": "C18",
+      "target": "C03",
+      "probability": 0.151724,
+      "raw_count": 22,
+      "out_degree_total": 145
+    },
+    {
+      "source": "C18",
+      "target": "C02",
+      "probability": 0.110345,
+      "raw_count": 16,
+      "out_degree_total": 145
+    },
+    {
+      "source": "C18",
+      "target": "C21",
+      "probability": 0.089655,
+      "raw_count": 13,
+      "out_degree_total": 145
+    },
+    {
+      "source": "C18",
+      "target": "C19",
+      "probability": 0.068966,
+      "raw_count": 10,
+      "out_degree_total": 145
+    },
+    {
+      "source": "C19",
+      "target": "C02",
+      "probability": 0.214724,
+      "raw_count": 35,
+      "out_degree_total": 163
+    },
+    {
+      "source": "C19",
+      "target": "C23",
+      "probability": 0.184049,
+      "raw_count": 30,
+      "out_degree_total": 163
+    },
+    {
+      "source": "C19",
+      "target": "C06",
+      "probability": 0.128834,
+      "raw_count": 21,
+      "out_degree_total": 163
+    },
+    {
+      "source": "C19",
+      "target": "C18",
+      "probability": 0.08589,
+      "raw_count": 14,
+      "out_degree_total": 163
+    },
+    {
+      "source": "C19",
+      "target": "C05",
+      "probability": 0.06135,
+      "raw_count": 10,
+      "out_degree_total": 163
+    },
+    {
+      "source": "C19",
+      "target": "C08",
+      "probability": 0.06135,
+      "raw_count": 10,
+      "out_degree_total": 163
+    },
+    {
+      "source": "C20",
+      "target": "C18",
+      "probability": 0.307692,
+      "raw_count": 32,
+      "out_degree_total": 104
+    },
+    {
+      "source": "C20",
+      "target": "C06",
+      "probability": 0.221154,
+      "raw_count": 23,
+      "out_degree_total": 104
+    },
+    {
+      "source": "C20",
+      "target": "C02",
+      "probability": 0.192308,
+      "raw_count": 20,
+      "out_degree_total": 104
+    },
+    {
+      "source": "C20",
+      "target": "C03",
+      "probability": 0.067308,
+      "raw_count": 7,
+      "out_degree_total": 104
+    },
+    {
+      "source": "C20",
+      "target": "C19",
+      "probability": 0.067308,
+      "raw_count": 7,
+      "out_degree_total": 104
+    },
+    {
+      "source": "C21",
+      "target": "C18",
+      "probability": 0.357143,
+      "raw_count": 10,
+      "out_degree_total": 28
+    },
+    {
+      "source": "C21",
+      "target": "C06",
+      "probability": 0.142857,
+      "raw_count": 4,
+      "out_degree_total": 28
+    },
+    {
+      "source": "C21",
+      "target": "C08",
+      "probability": 0.142857,
+      "raw_count": 4,
+      "out_degree_total": 28
+    },
+    {
+      "source": "C21",
+      "target": "C07",
+      "probability": 0.107143,
+      "raw_count": 3,
+      "out_degree_total": 28
+    },
+    {
+      "source": "C22",
+      "target": "C19",
+      "probability": 0.6,
+      "raw_count": 3,
+      "out_degree_total": 5
+    },
+    {
+      "source": "C23",
+      "target": "C02",
+      "probability": 0.686567,
+      "raw_count": 46,
+      "out_degree_total": 67
+    },
+    {
+      "source": "C23",
+      "target": "C06",
+      "probability": 0.223881,
+      "raw_count": 15,
+      "out_degree_total": 67
+    },
+    {
+      "source": "C25",
+      "target": "C20",
+      "probability": 1.0,
+      "raw_count": 3,
+      "out_degree_total": 3
+    }
+  ],
+  "node_out_degree": {
+    "C01": {
+      "total_transitions": 113,
+      "num_out_edges_kept": 7,
+      "num_out_edges_before_pruning": 10
+    },
+    "C02": {
+      "total_transitions": 187,
+      "num_out_edges_kept": 5,
+      "num_out_edges_before_pruning": 15
+    },
+    "C03": {
+      "total_transitions": 79,
+      "num_out_edges_kept": 7,
+      "num_out_edges_before_pruning": 12
+    },
+    "C04": {
+      "total_transitions": 53,
+      "num_out_edges_kept": 5,
+      "num_out_edges_before_pruning": 7
+    },
+    "C05": {
+      "total_transitions": 83,
+      "num_out_edges_kept": 4,
+      "num_out_edges_before_pruning": 13
+    },
+    "C06": {
+      "total_transitions": 302,
+      "num_out_edges_kept": 5,
+      "num_out_edges_before_pruning": 19
+    },
+    "C07": {
+      "total_transitions": 51,
+      "num_out_edges_kept": 6,
+      "num_out_edges_before_pruning": 10
+    },
+    "C08": {
+      "total_transitions": 87,
+      "num_out_edges_kept": 4,
+      "num_out_edges_before_pruning": 14
+    },
+    "C09": {
+      "total_transitions": 6,
+      "num_out_edges_kept": 1,
+      "num_out_edges_before_pruning": 2
+    },
+    "C10": {
+      "total_transitions": 3,
+      "num_out_edges_kept": 0,
+      "num_out_edges_before_pruning": 2
+    },
+    "C11": {
+      "total_transitions": 25,
+      "num_out_edges_kept": 3,
+      "num_out_edges_before_pruning": 7
+    },
+    "C12": {
+      "total_transitions": 21,
+      "num_out_edges_kept": 1,
+      "num_out_edges_before_pruning": 4
+    },
+    "C13": {
+      "total_transitions": 6,
+      "num_out_edges_kept": 0,
+      "num_out_edges_before_pruning": 5
+    },
+    "C14": {
+      "total_transitions": 1,
+      "num_out_edges_kept": 0,
+      "num_out_edges_before_pruning": 1
+    },
+    "C15": {
+      "total_transitions": 0,
+      "num_out_edges_kept": 0,
+      "num_out_edges_before_pruning": 0
+    },
+    "C16": {
+      "total_transitions": 0,
+      "num_out_edges_kept": 0,
+      "num_out_edges_before_pruning": 0
+    },
+    "C17": {
+      "total_transitions": 24,
+      "num_out_edges_kept": 3,
+      "num_out_edges_before_pruning": 8
+    },
+    "C18": {
+      "total_transitions": 145,
+      "num_out_edges_kept": 6,
+      "num_out_edges_before_pruning": 13
+    },
+    "C19": {
+      "total_transitions": 163,
+      "num_out_edges_kept": 6,
+      "num_out_edges_before_pruning": 19
+    },
+    "C20": {
+      "total_transitions": 104,
+      "num_out_edges_kept": 5,
+      "num_out_edges_before_pruning": 12
+    },
+    "C21": {
+      "total_transitions": 28,
+      "num_out_edges_kept": 4,
+      "num_out_edges_before_pruning": 8
+    },
+    "C22": {
+      "total_transitions": 5,
+      "num_out_edges_kept": 1,
+      "num_out_edges_before_pruning": 2
+    },
+    "C23": {
+      "total_transitions": 67,
+      "num_out_edges_kept": 2,
+      "num_out_edges_before_pruning": 7
+    },
+    "C24": {
+      "total_transitions": 4,
+      "num_out_edges_kept": 0,
+      "num_out_edges_before_pruning": 3
+    },
+    "C25": {
+      "total_transitions": 3,
+      "num_out_edges_kept": 1,
+      "num_out_edges_before_pruning": 1
+    }
+  }
+}

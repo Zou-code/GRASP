@@ -1,0 +1,55 @@
+You are decomposing a user's data-pipeline programming requirement into an ordered
+sequence of subtasks for the PyTorch TorchData library.
+
+You are given a catalog of FUNCTIONAL API CLUSTERS available in the current library.
+Each cluster groups a set of TorchData APIs that serve the same functional purpose,
+and is identified by a cluster ID and a name.
+
+# API Cluster Catalog
+<<CLUSTER_CATALOG>>
+
+# User Requirement
+<<USER_REQUIREMENT>>
+
+# Your Task
+Decompose the user requirement into an ordered list of subtasks that, executed in
+sequence, fulfill the requirement. Follow the natural order of a data pipeline
+(e.g., list/locate data -> open -> read/parse -> transform -> batch -> shuffle -> output).
+
+For EACH subtask you must:
+1. Write a concise natural-language description of what this step does.
+2. Assign exactly ONE cluster from the catalog above that provides the functionality
+   for this step. Report that cluster's exact ID and name. Choose the single
+   best-matching cluster; if none matches perfectly, choose the closest one.
+
+Granularity rule (important): each subtask must correspond to exactly ONE datapipe
+operation — roughly one API call in the final pipeline. In particular:
+- LISTING files, OPENING the listed files, and READING/PARSING their contents are
+  THREE separate operations; never merge them into a single "load the data" step.
+- If the requirement involves MULTIPLE data sources (e.g., local + S3 + URLs) or
+  MULTIPLE file formats that need different handling (e.g., zip vs tar vs bz2,
+  CSV vs JSON), produce a separate load branch per source/format (each with its own
+  list/open/read steps as needed), followed by an explicit step that combines or
+  routes the branches.
+- If an EXTERNAL raw Python sequence (e.g., a list of labels or URLs) must be zipped
+  or concatenated into the pipeline, add an explicit step that wraps that sequence
+  into a datapipe before the combining step.
+
+Rules:
+- Use ONLY cluster IDs that appear in the catalog above. Do not invent clusters.
+- Each subtask maps to exactly one cluster.
+- Keep the subtasks ordered by execution sequence.
+- Produce at most <<MAX_SUBTASKS>> subtasks. Do not pad with steps the requirement
+  does not need, but never merge distinct operations to save steps.
+
+# Output Format
+Respond with ONLY a JSON array (no prose, no markdown code fences). Each element
+must have exactly these three keys:
+
+[
+  {
+    "subtask": "<natural-language description of this step>",
+    "cluster_id": "<one cluster ID from the catalog, e.g. C03>",
+    "cluster_name": "<the exact name of that cluster>"
+  }
+]

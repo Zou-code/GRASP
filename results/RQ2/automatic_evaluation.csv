@@ -1,0 +1,10 @@
+model,variant,embedding_model,step_coverage,smart_precision,smart_recall,smart_f1,rouge1,rouge2,rougeL,avg_subtasks,num_tasks
+deepseek-v3.2,initial,text-embedding-ada-002,0.8986,0.9132,0.8965,0.9047,0.6509,0.3826,0.5556,8.54,100
+deepseek-v3.2,refined,text-embedding-ada-002,0.9027,0.9103,0.8998,0.905,0.6593,0.391,0.5639,9.16,100
+deepseek-v3.2,baseline,text-embedding-ada-002,0.899,0.9121,0.8968,0.9043,0.6469,0.3787,0.5509,7.52,100
+glm-4.7,initial,text-embedding-ada-002,0.9044,0.9208,0.9019,0.9112,0.6747,0.4119,0.5858,8.37,100
+glm-4.7,refined,text-embedding-ada-002,0.9084,0.9173,0.9054,0.9113,0.6904,0.4268,0.5974,9.06,100
+glm-4.7,baseline,text-embedding-ada-002,0.8948,0.9096,0.8928,0.9011,0.6386,0.3264,0.5211,7.31,100
+gpt-4o,initial,text-embedding-ada-002,0.9089,0.9184,0.9068,0.9125,0.7061,0.4568,0.6247,9.32,100
+gpt-4o,refined,text-embedding-ada-002,0.9123,0.9095,0.9091,0.9092,0.7006,0.4427,0.6015,10.11,100
+gpt-4o,baseline,text-embedding-ada-002,0.8839,0.892,0.8818,0.8868,0.6063,0.3212,0.4841,8.02,100

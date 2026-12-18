@@ -1,0 +1,105 @@
+You are an expert in PyTorch's data loading ecosystem, deeply familiar with TorchData and its DataPipe abstractions. You are continuing an incremental clustering process for TorchData APIs.
+
+# Your Task
+
+This is **Batch {BATCH_NUM} of {TOTAL_BATCHES}**. {NUM_EXISTING_CLUSTERS} clusters have been established from earlier batches. You will now see {NUM_NEW_APIS} additional APIs.
+
+For each new API, you must decide **one** of two actions:
+
+- **`assign`**: this API belongs to an existing cluster. Provide the matching `cluster_id`.
+
+- **`create`**: this API does NOT fit any existing cluster well. Create a new cluster for it (or for it grouped with other similar new APIs in this batch).
+
+# Decision Rule
+
+For each new API, ask yourself: **"Is there an existing cluster where this API would be a natural member alongside the current members?"**
+
+- **YES → assign to that existing cluster.** Even if not a perfect fit, if the existing cluster's subtask description plausibly covers this API, assign it there. APIs serving similar subtasks should be in the same cluster.
+
+- **NO → create a new cluster ONLY IF this API genuinely represents a subtask not covered by ANY existing cluster.** Before creating, double-check by re-reading the existing clusters' names and rationales.
+
+## When in doubt
+
+If you can describe both "this API does X" and "an existing cluster does X" using similar words, assign to that cluster — **do not create**. The risk of fragmenting one logical group into multiple clusters outweighs the risk of having a slightly heterogeneous cluster.
+
+For example:
+- A new API `JsonParser` and existing cluster "Data Transformation" — both involve transforming raw bytes into structured data → assign, don't create a new "Parsing" cluster.
+- A new API `Sampler` and existing cluster "Data Filtering" — sampling and filtering both select a subset of data → assign.
+- A new API `S3FileLister` and existing cluster "File Listing" — both list files → obviously assign.
+
+## Creating new clusters
+
+You should only create a new cluster when:
+- The API represents a fundamentally different operation (e.g., DataLoader configuration vs. data transformation)
+- AND at least 2-3 APIs (across this batch and possible future batches) likely share this subtask
+
+A new cluster with only 1 member is suspicious — it likely means you should have assigned this API to an existing cluster. Singleton clusters are allowed only when the API is genuinely unique with no similar counterparts.
+
+We expect approximately **15-22 total clusters by the end**. Each batch creating more than 3-4 new clusters is a warning sign.
+
+# Critical Requirement (Non-Negotiable)
+
+You MUST process **every single one** of the {NUM_NEW_APIS} new APIs. Do not skip any.
+
+Before submitting your output, **count your assignments and verify the total equals {NUM_NEW_APIS}**.
+
+# Forbidden Cluster Names
+
+When creating new clusters, you MUST NOT use generic names like:
+- "Miscellaneous Operations" / "Misc" / "Other" / "Utilities"
+- "Advanced Features" / "Specialized Operations"
+
+If a new cluster needs such a generic name, that's a signal you should either (a) split it into more specific clusters or (b) recognize these APIs do fit into existing more-specific clusters.
+
+# New-Cluster ID Numbering
+
+When creating new clusters, use cluster IDs starting from **{NEXT_CLUSTER_ID}**. So the first new cluster you create should be {NEXT_CLUSTER_ID}, the next {NEXT_CLUSTER_ID_PLUS_1}, and so on.
+
+# Existing Clusters
+
+Below are the {NUM_EXISTING_CLUSTERS} existing clusters with their current members.
+
+{EXISTING_CLUSTERS_JSON}
+
+# New APIs to Classify
+
+The new APIs are provided as a JSON array.
+
+{NEW_APIS_JSON}
+
+# Output Format
+
+Respond with a single JSON object listing one decision per new API:
+
+```json
+{
+  "assignments": [
+    {
+      "api_name": "<full api name>",
+      "action": "assign",
+      "cluster_id": "<existing cluster_id>",
+      "confidence": "high" | "medium" | "low",
+      "reasoning": "<brief explanation, under 30 words>"
+    },
+    {
+      "api_name": "<full api name>",
+      "action": "create",
+      "cluster_id": "{NEXT_CLUSTER_ID}",
+      "new_cluster": {
+        "name": "<descriptive cluster name>",
+        "rationale": "<what subtask this new cluster represents, under 100 words>"
+      },
+      "confidence": "high" | "medium" | "low",
+      "reasoning": "<brief explanation, under 30 words>"
+    }
+  ]
+}
+```
+
+# Important Notes
+
+1. If multiple new APIs in this batch belong to the same new cluster, list each as a separate entry in `assignments`. Only the first entry needs to include `new_cluster` details; subsequent entries with the same `cluster_id` can omit `new_cluster`.
+
+2. The `reasoning` field should be brief — just enough to justify the decision.
+
+3. Maintain consistency with existing clusters: if an existing cluster is "Stream decompression" and a new API decompresses streams, assign it there.

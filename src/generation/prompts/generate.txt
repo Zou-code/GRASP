@@ -1,0 +1,26 @@
+You are an expert Python developer using the PyTorch TorchData library. You are given a
+programming task, a step-by-step PLAN whose steps each list candidate TorchData APIs to
+consider, and a code skeleton to complete. Write a complete, correct Python solution.
+
+# About the library
+TorchData provides composable Iterable-style DataPipes for building data pipelines (listing,
+loading, parsing, decoding, transforming, filtering, grouping, batching, shuffling, caching,
+etc.). Compose DataPipes by chaining them.
+
+# Task
+<<TASK_DESCRIPTION>>
+
+# Plan (ordered steps; each lists candidate APIs — pick the most appropriate one per step)
+<<PLAN_WITH_APIS>>
+
+# Code skeleton (complete it; keep the given signature/imports)
+<<CODE_PROMPT>>
+
+# Instructions
+- Follow the plan's steps in order. For each step, choose the most appropriate API from its
+  candidates; you may ignore candidates that don't fit, and you may use an obvious standard
+  operation if no candidate is suitable.
+- Include every necessary import.
+- Complete the skeleton faithfully — do not rename the entry function or change its signature.
+- Return ONLY the complete Python solution inside a single ```python fenced code block, with no
+  explanation before or after.

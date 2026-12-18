@@ -1,0 +1,13 @@
+method,model,source,tasks,samples_per_task,pass@1_pct,pass@3_pct,pass@5_pct
+w/o Plan Refinement,deepseek-v3.2,no_plan_refinement_deepseek,100,10,22.7,36.4166666667,41.7261904762
+w/o Cluster Recall,deepseek-v3.2,no_cluster_recall_deepseek,100,10,33.5,47.9916666667,52.5158730159
+w/o Similarity Recall,deepseek-v3.2,no_semantic_recall_deepseek,100,10,34.4,46.6083333333,50.630952381
+w/o Plan Refinement & Cluster Recall,deepseek-v3.2,no_plan_refinement_no_cluster_recall_deepseek,100,10,21.4,34.9333333333,39.8531746032
+w/o Plan Refinement,gpt-4o,no_plan_refinement_gpt-4o,100,10,16.7,22.25,24.369047619
+w/o Cluster Recall,gpt-4o,no_cluster_recall_gpt-4o,100,10,19.2,27.475,31.1666666667
+w/o Similarity Recall,gpt-4o,no_semantic_recall_gpt-4o,100,10,23.4,33.5583333333,38.3531746032
+w/o Plan Refinement & Cluster Recall,gpt-4o,no_plan_refinement_no_cluster_recall_gpt-4o,100,10,15.5,21.5333333333,23.9722222222
+w/o Plan Refinement,glm-4.7,no_plan_refinement_glm-4.7,100,10,26.3,35.8416666667,39.6984126984
+w/o Cluster Recall,glm-4.7,no_cluster_recall_glm-4.7,100,10,26.8,40.5,45.2301587302
+w/o Similarity Recall,glm-4.7,no_semantic_recall_glm-4.7,100,10,32.0,44.0166666667,47.9166666667
+w/o Plan Refinement & Cluster Recall,glm-4.7,no_plan_refinement_no_cluster_recall_glm-4.7,100,10,14.8,27.4416666667,33.5357142857

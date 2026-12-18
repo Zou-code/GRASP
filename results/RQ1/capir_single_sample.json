@@ -1,0 +1,22 @@
+{
+  "method": "capir",
+  "model": "deepseek-chat",
+  "model_short_name": "deepseek",
+  "total_samples_evaluated": 100,
+  "total_tasks": 100,
+  "samples_per_task_distribution": {
+    "1_samples": 100
+  },
+  "requested_k_values": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "computed_k_values": [
+    1
+  ],
+  "pass_at_k": {
+    "pass@1": 0.22
+  }
+}

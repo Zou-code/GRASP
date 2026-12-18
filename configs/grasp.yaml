@@ -1,0 +1,54 @@
+name: grasp
+description: GRASP - Plan-Retrieve-Generate with API orchestration knowledge graph.
+planning:
+  cluster_catalog: data/api_clusters_with_descriptions.json
+  graph_file: data/api_graph.json
+  initial_decompose:
+    prompt_template: src/planning/prompts/decompose.txt
+    max_subtasks: 20
+    temperature: 0.2
+    max_tokens: 2048
+  plan_refinement:
+    prompt_template: src/planning/prompts/refine.txt
+    top_n_neighbors: 5
+    top_n_predecessors: 5
+    include_all_predecessors: false
+    strong_transition_threshold: 0.25
+    min_endpoint_support: 40
+    successor_suppress_clusters:
+    - C19
+    temperature: 0.3
+    max_tokens: 2048
+retrieval:
+  inventory_file: data/API_inventory_v0.6.csv
+  exclude_map_datapipes: false
+  dense:
+    top_n: 10
+  cluster_expansion:
+    enabled: true
+    max_per_cluster: null
+  usage_prior:
+    enabled: true
+    sequences_file: data/api_sequences.csv
+  ranking:
+    alpha: 0.25
+    freq_gamma: 0.3
+    top_k: 10
+    max_in_cluster: 2
+    rel_score_floor: 0.6
+    graph_score:
+      in_cluster_supported: 1.0
+      in_cluster_only: 0.5
+      sim_only: 0.0
+generation:
+  prompt_template: src/generation/prompts/generate.txt
+  include_api_signatures: true
+  include_api_examples: false
+  temperature: 0.2
+  top_p: 1.0
+  max_tokens: 2048
+graph:
+  min_probability: 0.05
+  min_raw_count: 3
+  top_n_per_node: 8
+  collapse_consecutive: true

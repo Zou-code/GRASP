@@ -1,0 +1,4 @@
+model_id: text-embedding-ada-002
+api_key_env: OPENAI_API_KEY
+base_url_env: OPENAI_BASE_URL
+batch_size: 64

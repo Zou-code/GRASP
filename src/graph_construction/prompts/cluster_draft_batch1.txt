@@ -1,0 +1,100 @@
+You are an expert in PyTorch's data loading ecosystem, deeply familiar with TorchData and its DataPipe abstractions. You are helping a research project that builds a knowledge graph over TorchData APIs to assist code generation models.
+
+# Your Task
+
+This is **Batch 1 of {TOTAL_BATCHES}** in an incremental clustering process. You will see {NUM_APIS} TorchData APIs in this batch. Group **ALL of them** into clusters such that:
+
+- APIs within the same cluster are **functionally interchangeable or tightly collaborative at the subtask level**. That is, when a developer plans a data pipeline at the subtask level (e.g., "list files", "shuffle samples", "cache results"), the APIs in one cluster typically serve the same subtask.
+
+- APIs in different clusters address **different subtasks** in the data pipeline.
+
+# Before You Start
+
+Briefly scan all {NUM_APIS} APIs in this batch. Identify the distinct subtasks they collectively cover. Then design clusters that each correspond to one subtask. **Resist the temptation to create a "catch-all" cluster** for APIs that don't fit neatly — those APIs likely indicate genuine subtasks you missed.
+
+# Critical Requirement (Non-Negotiable)
+
+You MUST include **every single one** of the {NUM_APIS} input APIs in your output. Do not skip any API. Do not omit APIs you find ambiguous or unfamiliar — if unsure, assign them to the most plausible cluster and mark `confidence: "low"`.
+
+Before submitting your output, **count the total members across all clusters and verify it equals {NUM_APIS}**.
+
+# Cluster Naming Strategy
+
+Cluster names should be **specific enough to be meaningful** but **broad enough to accommodate future related APIs**.
+
+- Good: "File enumeration and listing" (accommodates various file lister APIs)
+- Too narrow: "Listing files from local disk" (excludes S3 / cloud APIs)
+- Too broad: "File operations" (covers too many distinct subtasks)
+
+Subsequent batches will add more APIs to your clusters. Names that capture the *subtask* (what the cluster does at a functional level) age better than names that capture *specific implementations* (what the current members happen to be).
+
+# Forbidden Cluster Names
+
+You MUST NOT use any of these generic names (or close variants):
+- "Miscellaneous Operations" / "Misc" / "Other" / "Utilities"
+- "General Operations" / "Generic DataPipes"
+
+If a group of APIs seems to need such a generic name, that's a signal the group is too heterogeneous — split it into smaller, more focused clusters with precise names.
+
+# Concrete Examples of Good Clustering
+
+- A "File enumeration" cluster might group `FileLister`, `FSSpecFileLister`, `S3FileLister`, `IoPathFileLister` — they all list files but from different storage backends.
+
+- A "Stream decompression" cluster might group `TarArchiveLoader`, `Bz2FileLoader`, `XzFileLoader` — they all decompress archived/compressed binary streams.
+
+- `FileLister` and `FileOpener` should NOT be in the same cluster — although they often appear together, listing files (producing paths) and opening files (producing streams) are distinct subtasks.
+
+- `Mapper` and `FlatMapper` MAY be in the same cluster — both apply functions over data points; the difference (flattening output) is at the implementation level, not the subtask level.
+
+# Clustering Constraints for This Batch
+
+1. Each API must belong to **exactly one cluster**.
+
+2. Aim for approximately **6-9 clusters in this batch**. Subsequent batches will add new clusters as needed.
+
+3. Cluster sizes should be reasonable — typically 3-7 members per cluster. Singleton clusters are acceptable when an API is genuinely unique. Avoid clusters with more than 10 members in this batch.
+
+4. **Cluster names MUST be descriptive of a specific subtask**. Good: "Stream decompression", "Random sampling", "In-memory caching". Bad: "Data operations", "Loaders", "Various transformations".
+
+5. Provide a clear `rationale` for each cluster (1-2 sentences, under 100 words).
+
+6. For each member, indicate `confidence`: `"high"`, `"medium"`, or `"low"`.
+
+7. **Cluster IDs**: Use C01, C02, C03, ... starting from C01.
+
+# Input Format
+
+The APIs are provided as a JSON array. Each entry contains:
+- `api_name`: full module path of the API
+- `description`: what the API does
+- `parameters`: input parameters
+- `returns`: what it returns
+
+# Output Format
+
+Respond with a single JSON object:
+
+```json
+{
+  "num_clusters": <integer>,
+  "global_rationale": "<one paragraph explaining your clustering philosophy>",
+  "clusters": [
+    {
+      "cluster_id": "C01",
+      "name": "<descriptive cluster name>",
+      "rationale": "<what subtask this cluster represents, under 100 words>",
+      "members": [
+        {
+          "api_name": "<full api name>",
+          "confidence": "high" | "medium" | "low",
+          "note": "<optional, only if confidence is medium or low>"
+        }
+      ]
+    }
+  ]
+}
+```
+
+# The APIs to Cluster
+
+{API_LIST_JSON}

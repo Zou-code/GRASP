@@ -1,0 +1,84 @@
+You are revising a draft plan for solving a data-pipeline programming requirement
+with the PyTorch TorchData library.
+
+The draft plan is an ordered list of subtasks; each subtask is mapped to one functional
+API cluster. You are also given knowledge mined from a large corpus of real-world
+TorchData code, organized as a cluster-transition graph. Use this knowledge to improve
+the plan.
+
+# User Requirement
+<<USER_REQUIREMENT>>
+
+# Current Draft Plan
+<<CURRENT_PLAN>>
+
+# Knowledge A — Transition Support (how well each adjacent step connects in real code)
+For every pair of consecutive steps in the plan, this tells you whether that transition
+is supported by real code and how strong it is. Read the label on each pair carefully:
+- UNSUPPORTED means BOTH clusters are well-observed in real code, yet this direct transition
+  is rare/unseen — a real signal that an intermediate step may be missing or a cluster was
+  mis-assigned. Worth acting on.
+- INSUFFICIENT DATA means one of the clusters is itself rarely observed in the corpus, so the
+  missing edge is just sampling noise and carries NO signal — do not act on it.
+<<TRANSITION_KNOWLEDGE>>
+
+# Knowledge B — Orchestration Patterns (typical predecessors & successors of each cluster)
+For each cluster in the plan, this lists the clusters that, in real code, most often come
+right BEFORE it (predecessors) and right AFTER it (successors).
+- Successors: if a strong/typical successor of a cluster does not appear as the next step
+  in the plan, a useful intermediate subtask may be missing between them.
+- Predecessors (shown for the FIRST step of the plan): the first subtask has no earlier step
+  to validate against. If, in real code, this first cluster is usually preceded by a cluster
+  that represents a necessary earlier action (e.g. listing/loading before parsing), then the
+  plan is likely MISSING a leading step — consider prepending it.
+  (For both predecessors and successors, p is conditioned on the current cluster: a
+  successor's p = P(next | this cluster), a predecessor's p = P(prev | this cluster).)
+<<ORCHESTRATION_PATTERNS>>
+
+# Full API Cluster Catalog (the only clusters you may assign)
+<<CLUSTER_CATALOG>>
+
+# Your Task
+Produce a REVISED plan that better fulfills the user requirement, using the knowledge above:
+- Use Knowledge A to fix unsupported or implausible transitions (reorder, re-assign a
+  cluster, or insert a connecting step).
+- Use Knowledge B (successors) to insert genuinely missing intermediate subtasks that the
+  plan skipped between two steps.
+- Use Knowledge B (predecessors of the first step) to detect and prepend a missing LEADING
+  subtask, in case the plan started too late and skipped a necessary earlier action.
+
+Important constraints:
+- The graph is a HINT, not a mandate. Only insert a step if it is genuinely needed to
+  fulfill the user requirement. Do NOT add steps merely because the graph suggests them,
+  and do NOT drift away from what the user actually asked for.
+- NEVER delete or reorder a subtask that the user requirement explicitly asks for (e.g. an
+  explicitly requested "set length", "split into train/validation", or "cache" step) solely
+  because its transition is labelled UNSUPPORTED or INSUFFICIENT DATA. Absence of graph
+  evidence is NOT evidence that the step is wrong or in the wrong place.
+- Treat INSUFFICIENT DATA transitions as carrying no information at all: leave those steps
+  as they are unless the user requirement itself implies a change.
+- A DataPipe-wrapper/converter cluster (e.g. "Iterable and Map DataPipe Wrappers" /
+  IterableWrapper) means wrapping an EXTERNAL raw Python sequence — such as a list of labels
+  or a list of URLs — into a DataPipe so it can be combined with the main pipeline. Insert
+  such a step ONLY when the requirement introduces such an external sequence that must be
+  zipped, concatenated, or paired in. When you do, the step MUST describe wrapping THAT
+  external sequence (e.g. "wrap the list of labels into a DataPipe"), NOT the main pipeline —
+  the main pipeline is already a DataPipe and never needs wrapping. Do NOT insert a wrapper
+  step merely before caching, storing, shuffling, enumerating, or saving the existing pipeline.
+- Every subtask must map to exactly ONE cluster that appears in the catalog above. Do not
+  invent clusters.
+- Keep the subtasks ordered by execution sequence.
+- Produce at most <<MAX_SUBTASKS>> subtasks.
+- If the draft plan is already good, you may return it unchanged.
+
+# Output Format
+Respond with ONLY a JSON array (no prose, no markdown code fences). Each element must have
+exactly these three keys:
+
+[
+  {
+    "subtask": "<natural-language description of this step>",
+    "cluster_id": "<one cluster ID from the catalog, e.g. C03>",
+    "cluster_name": "<the exact name of that cluster>"
+  }
+]

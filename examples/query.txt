@@ -1,0 +1,1 @@
+Wrap the input iterable in a TorchData DataPipe, shuffle its items with a buffer of 100 and return batches of four. Keep the final partial batch.
